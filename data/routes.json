@@ -1,0 +1,849 @@
+{
+  "source": "https://takse.ru/",
+  "source_snapshot": "2026-12-01",
+  "prepared": "2026-12-22",
+  "language": "ru",
+  "note": "Справочные данные; наличие машины и стоимость подтверждаются при заказе. Ссылки не проверены повторно в реальном времени.",
+  "routes": [
+    {
+      "origin": "Москва",
+      "destination": "Ростов-на-Дону",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/gorod-moskva/gorod-rostov-na-donu/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Санкт-Петербург",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/gorod-moskva/gorod-sankt-peterburg/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Тула",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/gorod-moskva/gorod-tula/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Казань",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/gorod-moskva/gorod-kazan/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Воронеж",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/gorod-moskva/gorod-voronezh/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Краснодар",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/gorod-moskva/gorod-krasnodar/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Тверь",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Нижний Новгород",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/gorod-moskva/gorod-nizhniy-novgorod/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Уфа",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Сочи",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/gorod-moskva/gorod-sochi/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Ярославль",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Смоленск",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Липецк",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Екатеринбург",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Самара",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Челябинск",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Пермь",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Волгоград",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Саратов",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Курск",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Белгород",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Брянск",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Рязань",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Владимир",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Калуга",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Кострома",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Иваново",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Орёл",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Тамбов",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Ставрополь",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Кисловодск",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Псков",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Москва",
+      "destination": "Вологда",
+      "region": "Москва и Центральная Россия",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Боровичи",
+      "destination": "Великий Новгород",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Боровичи",
+      "destination": "Санкт-Петербург",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Боровичи",
+      "destination": "Москва",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Боровичи",
+      "destination": "Окуловка",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Боровичи",
+      "destination": "Валдай",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Санкт-Петербург",
+      "destination": "Выборг",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Санкт-Петербург",
+      "destination": "Псков",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Санкт-Петербург",
+      "destination": "Петрозаводск",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Санкт-Петербург",
+      "destination": "Великий Новгород",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Санкт-Петербург",
+      "destination": "Вологда",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Санкт-Петербург",
+      "destination": "Череповец",
+      "region": "Северо-Запад",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Салават",
+      "destination": "Уфа",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Стерлитамак",
+      "destination": "Уфа",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Туймазы",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Октябрьский",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Мелеуз",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Кумертау",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Нефтекамск",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Белебей",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Сибай",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Оренбург",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Пермь",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Екатеринбург",
+      "region": "Башкортостан",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Казань",
+      "destination": "Набережные Челны",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Казань",
+      "destination": "Бугульма",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Казань",
+      "destination": "Нижнекамск",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Казань",
+      "destination": "Альметьевск",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Казань",
+      "destination": "Самара",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Казань",
+      "destination": "Ижевск",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Казань",
+      "destination": "Чебоксары",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Казань",
+      "destination": "Ульяновск",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Самара",
+      "destination": "Тольятти",
+      "region": "Татарстан и Поволжье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Сочи",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/gorod-krasnodar/gorod-sochi/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Ростов-на-Дону",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Анапа",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/gorod-krasnodar/gorod-anapa/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Геленджик",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/gorod-krasnodar/gorod-gelendzhik/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Новороссийск",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/gorod-krasnodar/gorod-novorossiysk/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Туапсе",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Сочи",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Ставрополь",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Анапа",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Геленджик",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Туапсе",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Пятигорск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Кисловодск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Ессентуки",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Железноводск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Нальчик",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Архыз",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Теберда",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ставрополь",
+      "destination": "Пятигорск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ставрополь",
+      "destination": "Кисловодск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ставрополь",
+      "destination": "Ессентуки",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ставрополь",
+      "destination": "Архыз",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Кисловодск",
+      "destination": "Пятигорск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Екатеринбург",
+      "destination": "Челябинск",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Екатеринбург",
+      "destination": "Тюмень",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Екатеринбург",
+      "destination": "Пермь",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Екатеринбург",
+      "destination": "Нижний Тагил",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Екатеринбург",
+      "destination": "Курган",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Челябинск",
+      "destination": "Магнитогорск",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Новосибирск",
+      "destination": "Омск",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Новосибирск",
+      "destination": "Барнаул",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Новосибирск",
+      "destination": "Томск",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Новосибирск",
+      "destination": "Красноярск",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Иркутск",
+      "destination": "Братск",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Иркутск",
+      "destination": "Улан-Удэ",
+      "region": "Урал и Сибирь",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Уфа",
+      "destination": "Салават",
+      "region": "Дополнительные примеры",
+      "url": "https://takse.ru/gorod-ufa-bashkortostan-resp/gorod-salavat/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Выборг",
+      "destination": "Минск",
+      "region": "Дополнительные примеры",
+      "url": "https://takse.ru/gorod-vyborg/gorod-minsk/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Коренево",
+      "destination": "Курск",
+      "region": "Дополнительные примеры",
+      "url": "https://takse.ru/pgt-korenevo/gorod-kursk/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Томск",
+      "destination": "Толмачево",
+      "region": "Дополнительные примеры",
+      "url": "https://takse.ru/gorod-tomsk/airport-tolmachevo/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Новосибирск",
+      "destination": "Яровое",
+      "region": "Дополнительные примеры",
+      "url": "https://takse.ru/gorod-novosibirsk/gorod-yarovoe/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    }
+  ]
+}

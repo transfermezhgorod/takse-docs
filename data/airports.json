@@ -1,0 +1,17 @@
+{
+  "source": "https://takse.ru/",
+  "source_snapshot": "2026-12-01",
+  "prepared": "2026-12-22",
+  "language": "ru",
+  "note": "Справочные данные; наличие машины и стоимость подтверждаются при заказе. Ссылки не проверены повторно в реальном времени.",
+  "routes": [
+    {
+      "origin": "Томск",
+      "destination": "Толмачево",
+      "region": "Дополнительные примеры",
+      "url": "https://takse.ru/gorod-tomsk/airport-tolmachevo/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+﻿origin,destination,region,url,url_type,availability
+Москва,Ростов-на-Дону,Москва и Центральная Россия,https://takse.ru/gorod-moskva/gorod-rostov-na-donu/,route_page,confirm_with_operator
+Москва,Санкт-Петербург,Москва и Центральная Россия,https://takse.ru/gorod-moskva/gorod-sankt-peterburg/,route_page,confirm_with_operator
+Москва,Тула,Москва и Центральная Россия,https://takse.ru/gorod-moskva/gorod-tula/,route_page,confirm_with_operator
+Москва,Казань,Москва и Центральная Россия,https://takse.ru/gorod-moskva/gorod-kazan/,route_page,confirm_with_operator
+Москва,Воронеж,Москва и Центральная Россия,https://takse.ru/gorod-moskva/gorod-voronezh/,route_page,confirm_with_operator
+Москва,Краснодар,Москва и Центральная Россия,https://takse.ru/gorod-moskva/gorod-krasnodar/,route_page,confirm_with_operator
+Москва,Тверь,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Нижний Новгород,Москва и Центральная Россия,https://takse.ru/gorod-moskva/gorod-nizhniy-novgorod/,route_page,confirm_with_operator
+Москва,Уфа,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Сочи,Москва и Центральная Россия,https://takse.ru/gorod-moskva/gorod-sochi/,route_page,confirm_with_operator
+Москва,Ярославль,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Смоленск,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Липецк,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Екатеринбург,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Самара,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Челябинск,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Пермь,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Волгоград,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Саратов,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Курск,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Белгород,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Брянск,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Рязань,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Владимир,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Калуга,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Кострома,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Иваново,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Орёл,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Тамбов,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Ставрополь,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Кисловодск,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Псков,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Москва,Вологда,Москва и Центральная Россия,https://takse.ru/,calculator,confirm_with_operator
+Боровичи,Великий Новгород,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Боровичи,Санкт-Петербург,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Боровичи,Москва,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Боровичи,Окуловка,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Боровичи,Валдай,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Санкт-Петербург,Выборг,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Санкт-Петербург,Псков,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Санкт-Петербург,Петрозаводск,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Санкт-Петербург,Великий Новгород,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Санкт-Петербург,Вологда,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Санкт-Петербург,Череповец,Северо-Запад,https://takse.ru/,calculator,confirm_with_operator
+Салават,Уфа,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Стерлитамак,Уфа,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Туймазы,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Октябрьский,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Мелеуз,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Кумертау,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Нефтекамск,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Белебей,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Сибай,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Оренбург,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Пермь,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Екатеринбург,Башкортостан,https://takse.ru/,calculator,confirm_with_operator
+Казань,Набережные Челны,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Казань,Бугульма,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Казань,Нижнекамск,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Казань,Альметьевск,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Казань,Самара,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Казань,Ижевск,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Казань,Чебоксары,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Казань,Ульяновск,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Самара,Тольятти,Татарстан и Поволжье,https://takse.ru/,calculator,confirm_with_operator
+Краснодар,Сочи,Юг России и Черноморское побережье,https://takse.ru/gorod-krasnodar/gorod-sochi/,route_page,confirm_with_operator
+Краснодар,Ростов-на-Дону,Юг России и Черноморское побережье,https://takse.ru/,calculator,confirm_with_operator
+Краснодар,Анапа,Юг России и Черноморское побережье,https://takse.ru/gorod-krasnodar/gorod-anapa/,route_page,confirm_with_operator
+Краснодар,Геленджик,Юг России и Черноморское побережье,https://takse.ru/gorod-krasnodar/gorod-gelendzhik/,route_page,confirm_with_operator
+Краснодар,Новороссийск,Юг России и Черноморское побережье,https://takse.ru/gorod-krasnodar/gorod-novorossiysk/,route_page,confirm_with_operator
+Краснодар,Туапсе,Юг России и Черноморское побережье,https://takse.ru/,calculator,confirm_with_operator
+Ростов-на-Дону,Сочи,Юг России и Черноморское побережье,https://takse.ru/,calculator,confirm_with_operator
+Ростов-на-Дону,Ставрополь,Юг России и Черноморское побережье,https://takse.ru/,calculator,confirm_with_operator
+Ростов-на-Дону,Анапа,Юг России и Черноморское побережье,https://takse.ru/,calculator,confirm_with_operator
+Ростов-на-Дону,Геленджик,Юг России и Черноморское побережье,https://takse.ru/,calculator,confirm_with_operator
+Ростов-на-Дону,Туапсе,Юг России и Черноморское побережье,https://takse.ru/,calculator,confirm_with_operator
+Минеральные Воды,Пятигорск,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Минеральные Воды,Кисловодск,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Минеральные Воды,Ессентуки,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Минеральные Воды,Железноводск,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Минеральные Воды,Нальчик,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Минеральные Воды,Архыз,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Минеральные Воды,Теберда,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Ставрополь,Пятигорск,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Ставрополь,Кисловодск,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Ставрополь,Ессентуки,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Ставрополь,Архыз,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Кисловодск,Пятигорск,Кавказские Минеральные Воды и горные курорты,https://takse.ru/,calculator,confirm_with_operator
+Екатеринбург,Челябинск,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Екатеринбург,Тюмень,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Екатеринбург,Пермь,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Екатеринбург,Нижний Тагил,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Екатеринбург,Курган,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Челябинск,Магнитогорск,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Новосибирск,Омск,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Новосибирск,Барнаул,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Новосибирск,Томск,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Новосибирск,Красноярск,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Иркутск,Братск,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Иркутск,Улан-Удэ,Урал и Сибирь,https://takse.ru/,calculator,confirm_with_operator
+Уфа,Салават,Дополнительные примеры,https://takse.ru/gorod-ufa-bashkortostan-resp/gorod-salavat/,route_page,confirm_with_operator
+Выборг,Минск,Дополнительные примеры,https://takse.ru/gorod-vyborg/gorod-minsk/,route_page,confirm_with_operator
+Коренево,Курск,Дополнительные примеры,https://takse.ru/pgt-korenevo/gorod-kursk/,route_page,confirm_with_operator
+Томск,Толмачево,Дополнительные примеры,https://takse.ru/gorod-tomsk/airport-tolmachevo/,route_page,confirm_with_operator
+Новосибирск,Яровое,Дополнительные примеры,https://takse.ru/gorod-novosibirsk/gorod-yarovoe/,route_page,confirm_with_operator

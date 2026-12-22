@@ -1,0 +1,81 @@
+{
+  "source": "https://takse.ru/",
+  "source_snapshot": "2026-12-01",
+  "prepared": "2026-12-22",
+  "language": "ru",
+  "note": "Справочные данные; наличие машины и стоимость подтверждаются при заказе. Ссылки не проверены повторно в реальном времени.",
+  "pricing_basis": "per vehicle; indicative starting rates, not a universal formula",
+  "tariffs": [
+    {
+      "vehicle_class": "Стандарт",
+      "starting_rate_per_km": 30,
+      "currency": "RUB",
+      "passengers": 4,
+      "luggage_places": 3,
+      "examples": [
+        "Kia Rio",
+        "Hyundai Solaris",
+        "Volkswagen Polo"
+      ]
+    },
+    {
+      "vehicle_class": "Комфорт",
+      "starting_rate_per_km": 35,
+      "currency": "RUB",
+      "passengers": 4,
+      "luggage_places": 3,
+      "examples": [
+        "Skoda Octavia",
+        "Kia Cerato",
+        "Hyundai Elantra"
+      ]
+    },
+    {
+      "vehicle_class": "Комфорт+",
+      "starting_rate_per_km": 40,
+      "currency": "RUB",
+      "passengers": 4,
+      "luggage_places": 3,
+      "examples": [
+        "Toyota Camry",
+        "Kia K5",
+        "Hyundai Sonata"
+      ]
+    },
+    {
+      "vehicle_class": "Паркетник",
+      "starting_rate_per_km": 40,
+      "currency": "RUB",
+      "passengers": 4,
+      "luggage_places": 4,
+      "examples": [
+        "Hyundai Creta",
+        "Renault Duster",
+        "Kia Sportage"
+      ]
+    },
+    {
+      "vehicle_class": "Компактвэн",
+      "starting_rate_per_km": 45,
+      "currency": "RUB",
+      "passengers": 6,
+      "luggage_places": 5,
+      "examples": [
+        "Lada Largus",
+        "Volkswagen Caddy"
+      ]
+    },
+    {
+      "vehicle_class": "Минивэн",
+      "starting_rate_per_km": 50,
+      "currency": "RUB",
+      "passengers": 7,
+      "luggage_places": 7,
+      "examples": [
+        "Hyundai Starex",
+        "Volkswagen Caravelle",
+        "Mercedes-Benz Vito"
+      ]
+    }
+  ]
+}

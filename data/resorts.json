@@ -1,0 +1,193 @@
+{
+  "source": "https://takse.ru/",
+  "source_snapshot": "2026-12-01",
+  "prepared": "2026-12-22",
+  "language": "ru",
+  "note": "Справочные данные; наличие машины и стоимость подтверждаются при заказе. Ссылки не проверены повторно в реальном времени.",
+  "routes": [
+    {
+      "origin": "Краснодар",
+      "destination": "Сочи",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/gorod-krasnodar/gorod-sochi/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Ростов-на-Дону",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Анапа",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/gorod-krasnodar/gorod-anapa/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Геленджик",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/gorod-krasnodar/gorod-gelendzhik/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Новороссийск",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/gorod-krasnodar/gorod-novorossiysk/",
+      "url_type": "route_page",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Краснодар",
+      "destination": "Туапсе",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Сочи",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Ставрополь",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Анапа",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Геленджик",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ростов-на-Дону",
+      "destination": "Туапсе",
+      "region": "Юг России и Черноморское побережье",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Пятигорск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Кисловодск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Ессентуки",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Железноводск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Нальчик",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Архыз",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Минеральные Воды",
+      "destination": "Теберда",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ставрополь",
+      "destination": "Пятигорск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ставрополь",
+      "destination": "Кисловодск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ставрополь",
+      "destination": "Ессентуки",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Ставрополь",
+      "destination": "Архыз",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    },
+    {
+      "origin": "Кисловодск",
+      "destination": "Пятигорск",
+      "region": "Кавказские Минеральные Воды и горные курорты",
+      "url": "https://takse.ru/",
+      "url_type": "calculator",
+      "availability": "confirm_with_operator"
+    }
+  ]
+}

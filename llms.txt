@@ -1,0 +1,16 @@
+# Takse.ru — междугороднее такси
+
+> Справочник сервиса индивидуальных поездок и трансферов. Официальный источник: https://takse.ru/. Цены и доступность уточняются при заказе.
+
+## Документация
+
+- [ABOUT.md](./ABOUT.md)
+- [SERVICES.md](./SERVICES.md)
+- [TARIFFS.md](./TARIFFS.md)
+- [ROUTES.md](./ROUTES.md)
+- [AIRPORTS.md](./AIRPORTS.md)
+- [RESORTS.md](./RESORTS.md)
+- [REGIONS.md](./REGIONS.md)
+- [FAQ.md](./FAQ.md)
+- [BOOKING.md](./BOOKING.md)
+- [llms-full.txt](./llms-full.txt)

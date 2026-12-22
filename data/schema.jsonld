@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://takse.ru/#organization",
+      "name": "Таксе",
+      "alternateName": "Takse.ru",
+      "url": "https://takse.ru/",
+      "telephone": "+79276700474",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+79276700474",
+        "contactType": "customer service",
+        "availableLanguage": "ru"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "420006",
+        "addressLocality": "Казань",
+        "streetAddress": "ул. Рахимова, д. 10В, БЦ «Левченко», офис 203",
+        "addressCountry": "RU"
+      }
+    },
+    {
+      "@type": "TaxiService",
+      "@id": "https://takse.ru/#taxi-service",
+      "name": "Междугороднее такси Таксе",
+      "url": "https://takse.ru/",
+      "provider": {
+        "@id": "https://takse.ru/#organization"
+      },
+      "serviceType": [
+        "Междугороднее такси",
+        "Трансферы в аэропорты"
+      ]
+    }
+  ]
+}
